@@ -38,10 +38,10 @@ A Python-based application that calculates delivery partners' daily earnings bas
 
 **Key Concepts:** Variables, User Input, Data Types, Type Conversion, Arithmetic Operations, and F-Strings.
 
-More projects and exercises will be added as the repository grows.
 
 
-###2. Customer Ticket Tracker
+
+### 2. Customer Ticket Tracker
 This is a practical Python project that manages customer support tickets and analyzes ticket categories and statuses.
 The two LinkedIn images will cover:
 1. Project overview: Ticket management, category-wise counts, open/closed status, unique categories, and business insights.
