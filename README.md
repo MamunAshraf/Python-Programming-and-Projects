@@ -40,6 +40,14 @@ A Python-based application that calculates delivery partners' daily earnings bas
 
 More projects and exercises will be added as the repository grows.
 
+
+###2. Customer Ticket Tracker
+This is a practical Python project that manages customer support tickets and analyzes ticket categories and statuses.
+The two LinkedIn images will cover:
+1. Project overview: Ticket management, category-wise counts, open/closed status, unique categories, and business insights.
+2. Important Python code: Dictionaries, lists, for loops, enumerate(), sets, tuples, and intersection().
+A key finding from your actual dataset: delivery and refund each have 2 tickets, while payment has 1. There are 3 open tickets and 2 closed tickets.
+
 ## 👨‍💻 About
 This repository reflects my practical work with Python and my interest in applying programming, data analysis, and problem-solving techniques to real-world business challenges.
 
